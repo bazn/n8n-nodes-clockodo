@@ -1,0 +1,20 @@
+{
+	"node": "@bazulu1/n8n-nodes-clockodo.clockodo",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Productivity"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://www.npmjs.com/package/@bazulu1/n8n-nodes-clockodo#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://www.npmjs.com/package/@bazulu1/n8n-nodes-clockodo"
+			}
+		]
+	}
+}
